@@ -1,0 +1,24 @@
+{
+    "configurations": [
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:my-sweetie-cli}",
+            "name": "Debug my-sweetie-cli",
+            "target": "my-sweetie-cli",
+            "configuration": "debug",
+            "preLaunchTask": "swift: Build Debug my-sweetie-cli"
+        },
+        {
+            "type": "swift",
+            "request": "launch",
+            "args": [],
+            "cwd": "${workspaceFolder:my-sweetie-cli}",
+            "name": "Release my-sweetie-cli",
+            "target": "my-sweetie-cli",
+            "configuration": "release",
+            "preLaunchTask": "swift: Build Release my-sweetie-cli"
+        }
+    ]
+}
